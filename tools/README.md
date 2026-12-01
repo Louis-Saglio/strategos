@@ -120,7 +120,7 @@ worker pulling from one queue; a match whose ssh transport fails is
 requeued (a host failing twice is dropped, leftovers run locally).
 
 ```sh
-tools/run.sh --verify-host vps2 -l 30 tmp/verify 1-3     # bit-identical check, marks it verified
+tools/run.sh --verify-host thinkpad -l 30 tmp/verify 1-3    # bit-identical check, marks it verified
 tools/run.sh --calibrate local 8,12,16,24 -l 45 -p petra/5:athen:1 -p petra/5:rome:2 tmp/cal
 ```
 
@@ -867,7 +867,7 @@ The set grants 68 of the 84 kinds. Never in a ledger within 14 minutes:
 ```sh
 tools/league.py -l 30 tmp/league-NAME 9301-9332                 # working tree against every member
 tools/league.py -l 30 --candidate .@c61665b tmp/league-base 9301-9332
-tools/league.py -l 30 --members push,boom tmp/league-x 1-16 -- -M random/lake -H thinkpad,vps2
+tools/league.py -l 30 --members push,boom tmp/league-x 1-16 -- -M random/lake -H thinkpad
 tools/league.py --table tmp/league-NAME                         # the table again
 ```
 
