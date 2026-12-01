@@ -154,9 +154,8 @@ trigger scripts and tooling engine builds (see "The game stays stock").
   pinned, under `nice`/`ionice`. Run batches as background jobs with a
   completion notification — never poll. Syntax-check the mod before a
   batch: a broken JS file wastes every slot.
-- **Use all available CPU**: boobynator (16 threads), the thinkpad
-  (`ssh thinkpad`, 8 threads, when it is on and on mains power) and vps2
-  (`ssh vps2`, 4 cores, 7 GB, shared with its services). Slot counts come
+- **Use all available CPU**: boobynator (16 threads) and the thinkpad
+  (`ssh thinkpad`, 8 threads, when it is on and on mains power). Slot counts come
   from measured throughput, not habit. A host joins a batch only once its
   games are verified bit-identical to boobynator's on the same seeds.
 - **Visual**: when telemetry is not enough, replay the recorded game in
